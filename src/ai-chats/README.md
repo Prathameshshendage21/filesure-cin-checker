@@ -6,7 +6,7 @@ This folder contains the AI conversations used during the development of FileSur
 
 **Conversation 1 — FileSure CIN Checker Development**
 
-[View ChatGPT Conversation](https://chatgpt.com/share/6b356d02-50d4-83ee-92e1-30b88ac9ed5a)
+[View ChatGPT Conversation](https://chatgpt.com/share/6b356ec4-9190-83ee-b2f6-4ba340b95209)
 
 ### Topics Covered
 - Project planning and architecture.
